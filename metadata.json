@@ -1,0 +1,6 @@
+{
+  "name": "SmartKey AI",
+  "description": "Multilingual AI keyboard with real InputMethodService, 50+ languages including English and Bengali, online/offline translation, automatic language detection, AI writing & grammar tools, and privacy protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
